@@ -10,7 +10,7 @@ export default function GhBadge(props: { name: string; className?: string }) {
     >
       <img
         className="avatar h-[1.2em] rounded-full"
-        src={`https://wsrv.nl/?url=github.com/${name}.png%3fsize=48`}
+        src={`https://avatars-githubusercontent-webp.webp.se/${name}?s=48`}
         alt=""
       />
       {name}

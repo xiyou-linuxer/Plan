@@ -1,2 +1,5 @@
 allowBuilds:
   sharp: true
+patchedDependencies:
+  # Zod rejects the missing children prop during Layout validation (nextra#4989).
+  nextra-theme-docs@4.6.1: patches/nextra-theme-docs@4.6.1.patch
